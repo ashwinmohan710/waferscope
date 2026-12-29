@@ -1,0 +1,13 @@
+apiVersion: 1
+datasources:
+  - name: WaferScope
+    uid: waferscope
+    type: grafana-postgresql-datasource
+    url: ${DB_HOST}
+    user: waferscope
+    secureJsonData:
+      password: waferscope
+    jsonData:
+      database: waferscope
+      sslmode: disable
+      postgresVersion: 1600

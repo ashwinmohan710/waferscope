@@ -1,0 +1,7 @@
+data/
+__pycache__/
+node_modules/
+web/dist/
+.pytest_cache/
+.ruff_cache/
+models/wafer.pt
